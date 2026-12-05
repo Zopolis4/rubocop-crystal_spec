@@ -6,6 +6,10 @@ AllCops:
   Include:
     - '**/*.cr'
 
+MSpec/BeFalse:
+  Description: 'This cop replaces usages of the == false matcher with the be_false matcher.'
+  Enabled: true
+
 MSpec/BeTrue:
   Description: 'This cop replaces usages of the == true matcher with the be_true matcher.'
   Enabled: true

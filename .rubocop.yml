@@ -14,6 +14,7 @@ Gemspec/RequiredRubyVersion:
 InternalAffairs/OnSendWithoutOnCSend:
   Exclude:
     # There aren't any examples of safe navigation calls to should or should_not in ruby/spec, so this is fine for now.
+    - 'lib/rubocop/cop/mspec/be_false.rb'
     - 'lib/rubocop/cop/mspec/be_true.rb'
     - 'lib/rubocop/cop/mspec/spec_helper.rb'
 
