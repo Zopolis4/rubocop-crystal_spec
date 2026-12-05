@@ -1,0 +1,11 @@
+AllCops:
+  DisabledByDefault: true
+  inherit_mode:
+    merge:
+      - Include
+  Include:
+    - '**/*.cr'
+
+MSpec/SpecHelper:
+  Description: "This cop replaces requires of a custom spec_helper with Crystal's Spec module."
+  Enabled: true

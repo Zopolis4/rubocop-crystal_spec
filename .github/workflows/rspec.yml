@@ -1,0 +1,16 @@
+name: RSpec
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Download source
+        uses: actions/checkout@v7
+      - name: Install Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3.8'
+      - name: Install dependencies
+        run: gem install rspec rubocop
+      - name: Run spec
+        run: rspec
